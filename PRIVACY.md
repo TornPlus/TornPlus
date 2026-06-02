@@ -38,8 +38,10 @@ The app is intended for Torn players (typically 13+). It is not directed at chil
 
 ## Your choices & contact
 
-You can stop all data collection by uninstalling the app. To request deletion of crash/analytics
-data, or for any privacy question, contact: **xthunderkill@gmail.com**.
+You can stop all data collection in-app at any time via **Settings → Advanced → "Send usage &
+crash data"** (turning it off also clears your analytics ID on the device), or by uninstalling the
+app. To request deletion of crash/analytics data, or for any privacy question, contact:
+**xthunderkill@gmail.com**.
 
 > Replace the contact above with your preferred public address before publishing, and host this
 > page at a stable URL (e.g. GitHub Pages) for the Play Console privacy-policy field.

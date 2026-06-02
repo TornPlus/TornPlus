@@ -14,7 +14,7 @@ random app-installation identifier — never to your name or your Torn account. 
 3. We delete the associated data within **30 days** and reply to confirm.
 
 You can also stop all collection yourself at any time by **uninstalling the app**, or by turning off
-**"Send usage & crash data"** in Settings (if available in your version).
+**"Send usage & crash data"** in Settings → Advanced.
 
 ## What data is collected, deleted, and kept
 
